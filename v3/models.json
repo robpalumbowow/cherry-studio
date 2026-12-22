@@ -30,6 +30,24 @@
     },
     {
       "capabilities": [
+        "video-generation"
+      ],
+      "id": "happywan",
+      "inputModalities": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "metadata": {},
+      "name": "HappyWan",
+      "outputModalities": [
+        "video"
+      ],
+      "ownedBy": "alibaba"
+    },
+    {
+      "capabilities": [
         "function-call",
         "reasoning",
         "image-recognition",
@@ -373,6 +391,53 @@
           "high"
         ]
       }
+    },
+    {
+      "capabilities": [
+        "audio-recognition",
+        "audio-transcript"
+      ],
+      "id": "qwen-audio-3-0-asr-flash",
+      "inputModalities": [
+        "audio"
+      ],
+      "metadata": {},
+      "name": "Qwen Audio 3.0 ASR Flash",
+      "outputModalities": [
+        "text"
+      ],
+      "ownedBy": "alibaba"
+    },
+    {
+      "capabilities": [
+        "audio-recognition",
+        "audio-generation"
+      ],
+      "id": "qwen-audio-3-0-realtime-plus",
+      "inputModalities": [
+        "audio"
+      ],
+      "metadata": {},
+      "name": "Qwen Audio 3.0 Realtime Plus",
+      "outputModalities": [
+        "audio"
+      ],
+      "ownedBy": "alibaba"
+    },
+    {
+      "capabilities": [
+        "audio-generation"
+      ],
+      "id": "qwen-audio-3-0-tts-plus",
+      "inputModalities": [
+        "text"
+      ],
+      "metadata": {},
+      "name": "Qwen Audio 3.0 TTS Plus",
+      "outputModalities": [
+        "audio"
+      ],
+      "ownedBy": "alibaba"
     },
     {
       "capabilities": [
@@ -5175,6 +5240,24 @@
     },
     {
       "capabilities": [
+        "video-generation"
+      ],
+      "id": "wan3-0-video",
+      "inputModalities": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "metadata": {},
+      "name": "Wan 3.0 Video",
+      "outputModalities": [
+        "video"
+      ],
+      "ownedBy": "alibaba"
+    },
+    {
+      "capabilities": [
         "image-generation"
       ],
       "family": "z-image",
@@ -7060,6 +7143,87 @@
     },
     {
       "capabilities": [
+        "reasoning",
+        "function-call",
+        "image-recognition",
+        "structured-output",
+        "file-input"
+      ],
+      "contextWindow": 1000000,
+      "family": "claude-opus",
+      "id": "claude-opus-5-6",
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "maxOutputTokens": 128000,
+      "metadata": {},
+      "name": "Claude Opus 5.6",
+      "outputModalities": [
+        "text"
+      ],
+      "ownedBy": "anthropic",
+      "parameterSupport": {
+        "frequencyPenalty": false,
+        "maxTokens": true,
+        "presencePenalty": false,
+        "stopSequences": true,
+        "systemMessage": true,
+        "temperature": {
+          "supported": false
+        },
+        "topK": {
+          "supported": false
+        },
+        "topP": {
+          "supported": false
+        }
+      },
+      "pricing": {
+        "cacheRead": {
+          "currency": "USD",
+          "perMillionTokens": 0.2
+        },
+        "cacheWrite": {
+          "currency": "USD",
+          "perMillionTokens": 5
+        },
+        "input": {
+          "currency": "USD",
+          "perMillionTokens": 4
+        },
+        "output": {
+          "currency": "USD",
+          "perMillionTokens": 20
+        }
+      },
+      "reasoning": {
+        "controls": [
+          {
+            "default": "medium",
+            "kind": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "defaultEffort": "medium",
+        "supportedEfforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "wireDialect": "adaptive-always"
+      }
+    },
+    {
+      "capabilities": [
         "function-call",
         "reasoning",
         "image-recognition",
@@ -7526,6 +7690,87 @@
           "none"
         ],
         "wireDialect": "adaptive-between-tools"
+      }
+    },
+    {
+      "capabilities": [
+        "reasoning",
+        "function-call",
+        "image-recognition",
+        "structured-output",
+        "file-input"
+      ],
+      "contextWindow": 1000000,
+      "family": "claude-sonnet",
+      "id": "claude-sonnet-5-6",
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "maxOutputTokens": 128000,
+      "metadata": {},
+      "name": "Claude Sonnet 5.6",
+      "outputModalities": [
+        "text"
+      ],
+      "ownedBy": "anthropic",
+      "parameterSupport": {
+        "frequencyPenalty": false,
+        "maxTokens": true,
+        "presencePenalty": false,
+        "stopSequences": true,
+        "systemMessage": true,
+        "temperature": {
+          "supported": false
+        },
+        "topK": {
+          "supported": false
+        },
+        "topP": {
+          "supported": false
+        }
+      },
+      "pricing": {
+        "cacheRead": {
+          "currency": "USD",
+          "perMillionTokens": 0.1
+        },
+        "cacheWrite": {
+          "currency": "USD",
+          "perMillionTokens": 2.5
+        },
+        "input": {
+          "currency": "USD",
+          "perMillionTokens": 2
+        },
+        "output": {
+          "currency": "USD",
+          "perMillionTokens": 10
+        }
+      },
+      "reasoning": {
+        "controls": [
+          {
+            "default": "medium",
+            "kind": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "defaultEffort": "medium",
+        "supportedEfforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "wireDialect": "adaptive-always"
       }
     },
     {
@@ -20376,6 +20621,51 @@
     },
     {
       "capabilities": [
+        "reasoning",
+        "function-call",
+        "image-recognition"
+      ],
+      "contextWindow": 1000000,
+      "id": "minimax-deepseek-flash",
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "maxOutputTokens": 393216,
+      "metadata": {},
+      "name": "DeepSeek-Flash",
+      "outputModalities": [
+        "text"
+      ],
+      "ownedBy": "minimax",
+      "reasoning": {
+        "controls": [
+          {
+            "default": "max",
+            "kind": "effort",
+            "values": [
+              "none",
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "defaultEffort": "max",
+        "supportedEfforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      }
+    },
+    {
+      "capabilities": [
         "image-recognition",
         "video-generation",
         "file-input"
@@ -20908,51 +21198,6 @@
         ],
         "defaultEffort": "max",
         "supportedEfforts": [
-          "low",
-          "medium",
-          "high",
-          "xhigh",
-          "max"
-        ]
-      }
-    },
-    {
-      "capabilities": [
-        "reasoning",
-        "function-call",
-        "image-recognition"
-      ],
-      "contextWindow": 1000000,
-      "id": "minimax-deepseek-flash",
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "maxOutputTokens": 393216,
-      "metadata": {},
-      "name": "DeepSeek-Flash",
-      "outputModalities": [
-        "text"
-      ],
-      "ownedBy": "minimax",
-      "reasoning": {
-        "controls": [
-          {
-            "default": "max",
-            "kind": "effort",
-            "values": [
-              "none",
-              "low",
-              "medium",
-              "high",
-              "xhigh",
-              "max"
-            ]
-          }
-        ],
-        "defaultEffort": "max",
-        "supportedEfforts": [
-          "none",
           "low",
           "medium",
           "high",
@@ -22638,6 +22883,47 @@
     },
     {
       "capabilities": [
+        "reasoning",
+        "function-call",
+        "image-recognition",
+        "video-recognition"
+      ],
+      "contextWindow": 1048576,
+      "family": "kimi-k3.2",
+      "id": "k3-2-flash",
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "metadata": {},
+      "name": "Kimi K3.2 Flash",
+      "outputModalities": [
+        "text"
+      ],
+      "ownedBy": "moonshot",
+      "reasoning": {
+        "controls": [
+          {
+            "default": "high",
+            "kind": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "defaultEffort": "high",
+        "supportedEfforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      }
+    },
+    {
+      "capabilities": [
         "function-call",
         "reasoning",
         "structured-output"
@@ -23612,6 +23898,21 @@
     },
     {
       "capabilities": [
+        "embedding"
+      ],
+      "id": "embed-qa-4",
+      "inputModalities": [
+        "text"
+      ],
+      "metadata": {},
+      "name": "Embed QA 4",
+      "outputModalities": [
+        "vector"
+      ],
+      "ownedBy": "nvidia"
+    },
+    {
+      "capabilities": [
         "image-recognition",
         "file-input"
       ],
@@ -23696,6 +23997,37 @@
           "perMillionTokens": 0
         }
       }
+    },
+    {
+      "capabilities": [
+        "embedding"
+      ],
+      "id": "llama-3-2-nemoretriever-1b-vlm-embed-v1",
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "metadata": {},
+      "name": "Llama 3.2 NeMo Retriever 1B VLM Embed v1",
+      "outputModalities": [
+        "vector"
+      ],
+      "ownedBy": "nvidia"
+    },
+    {
+      "capabilities": [
+        "embedding"
+      ],
+      "id": "llama-3-2-nv-embedqa-1b-v1",
+      "inputModalities": [
+        "text"
+      ],
+      "metadata": {},
+      "name": "Llama 3.2 NV-EmbedQA 1B v1",
+      "outputModalities": [
+        "vector"
+      ],
+      "ownedBy": "nvidia"
     },
     {
       "capabilities": [
@@ -23819,6 +24151,38 @@
           "perMillionTokens": 0
         }
       }
+    },
+    {
+      "capabilities": [
+        "embedding"
+      ],
+      "id": "nemotron-3-5-embed-1b",
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "metadata": {},
+      "name": "Nemotron 3.5 Embed 1B",
+      "outputModalities": [
+        "vector"
+      ],
+      "ownedBy": "nvidia"
+    },
+    {
+      "capabilities": [
+        "embedding"
+      ],
+      "id": "nemotron-3-5-embed-8b",
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "metadata": {},
+      "name": "Nemotron 3.5 Embed 8B",
+      "outputModalities": [
+        "vector"
+      ],
+      "ownedBy": "nvidia"
     },
     {
       "capabilities": [
@@ -24417,6 +24781,37 @@
           "perMillionTokens": 0
         }
       }
+    },
+    {
+      "capabilities": [
+        "embedding"
+      ],
+      "id": "nv-embedqa-mistral-7b-v2",
+      "inputModalities": [
+        "text"
+      ],
+      "metadata": {},
+      "name": "NV-EmbedQA Mistral 7B v2",
+      "outputModalities": [
+        "vector"
+      ],
+      "ownedBy": "nvidia"
+    },
+    {
+      "capabilities": [
+        "embedding"
+      ],
+      "id": "nvclip",
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "metadata": {},
+      "name": "NVCLIP",
+      "outputModalities": [
+        "vector"
+      ],
+      "ownedBy": "nvidia"
     },
     {
       "capabilities": [
@@ -31258,6 +31653,21 @@
           "perMillionTokens": 0
         }
       }
+    },
+    {
+      "capabilities": [
+        "embedding"
+      ],
+      "id": "arctic-embed-l",
+      "inputModalities": [
+        "text"
+      ],
+      "metadata": {},
+      "name": "Arctic Embed L",
+      "outputModalities": [
+        "vector"
+      ],
+      "ownedBy": "snowflake"
     },
     {
       "capabilities": [
@@ -38221,5 +38631,5 @@
       "ownedBy": "zhipu"
     }
   ],
-  "version": "0f5691d1334a9c0d"
+  "version": "7ad1460bae8418ba"
 }
